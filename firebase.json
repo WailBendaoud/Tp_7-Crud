@@ -1,0 +1,31 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "atelier7-crud-wailbendaoud",
+          "appId": "1:859877940929:android:1a955e60c0f74f45fa7e40",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "atelier7-crud-wailbendaoud",
+          "configurations": {
+            "android": "1:859877940929:android:1a955e60c0f74f45fa7e40",
+            "ios": "1:859877940929:ios:bbd3dfa0c31ca4d4fa7e40",
+            "macos": "1:859877940929:ios:bbd3dfa0c31ca4d4fa7e40",
+            "web": "1:859877940929:web:e479229d8ebff26cfa7e40",
+            "windows": "1:859877940929:web:d18fb16d540d7ea3fa7e40"
+          }
+        }
+      }
+    }
+  },
+  "firestore": {
+    "rules": "firestore.rules"
+  },
+  "database": {
+    "rules": "database.rules.json"
+  }
+}

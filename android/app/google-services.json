@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "859877940929",
+    "firebase_url": "https://atelier7-crud-wailbendaoud-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "atelier7-crud-wailbendaoud",
+    "storage_bucket": "atelier7-crud-wailbendaoud.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:859877940929:android:1a955e60c0f74f45fa7e40",
+        "android_client_info": {
+          "package_name": "com.example.atelier7_crud"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBSAtlUxJKkzrM-l8S47EQhuKPKCsGI6ow"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
